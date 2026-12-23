@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Digital",
+  "description": "International digital marketing, creative media, web development, and AI solutions agency helping businesses grow across global markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
