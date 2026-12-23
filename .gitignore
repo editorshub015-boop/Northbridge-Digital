@@ -6,4 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
-data/
+# Inquiry records written by server.ts (root folder only; src/data is source code)
+/data/
